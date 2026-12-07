@@ -1,5 +1,20 @@
 # Changelog
 
+## 🚀 Release `@addon-core/inject-script` v0.5.5 (2026-12-07)
+
+
+### 📦 Dependencies
+
+* update dependencies ([2963f2d](https://github.com/addon-stack/inject-script/commit/2963f2d4a3e2f2831f10c5bc2a47603378b3349f))
+
+
+
+
+
+### 🙌 Contributors
+
+- [Anjey Tsibylskij](https://github.com/atldays) (@atldays) — 1 commits
+
 ## 🚀 Release `@addon-core/inject-script` v0.5.4 (2026-11-16)
 
 
